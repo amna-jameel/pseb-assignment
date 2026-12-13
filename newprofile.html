@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amna Jameel | Full Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="newprofile.css">
+</head>
+
+<body>
+
+    <header class="topbar">
+        <div class="wrap topbar-inner">
+            <a class="brand" href="#top">Amna Jameel</a>
+            <nav aria-label="Main">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#education">Education</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="wrap" id="top">
+
+        <!-- Hero -->
+        <section class="hero">
+            <img class="avatar" src="../pfp amna.png" alt="Portrait of Amna Jameel">
+            <div class="hero-text">
+                <h1>Amna Jameel</h1>
+                <p class="role">Full Stack Developer</p>
+                <p class="lead">I build modern, user-friendly web applications with React, Next.js and Node.js.</p>
+                <div class="actions">
+                    <a class="btn btn-primary" href="#projects">View projects</a>
+                    <a class="btn btn-ghost" href="#contact">Get in touch</a>
+                </div>
+                <div class="socials">
+                    <a href="https://www.linkedin.com/in/amna-jameel" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://www.instagram.com/aamnaah.732/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://github.com/amna-jameel" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About + Education -->
+        <div class="two-col">
+            <section id="about" class="panel">
+                <h2>About me</h2>
+                <p>I'm Amna, a full-stack developer passionate about building modern and user-friendly web applications.</p>
+            </section>
+
+            <section id="education" class="panel">
+                <h2>Education</h2>
+                <p class="strong">BS Computer Science</p>
+                <p>Govt. Sadiq Women University, Bahawalpur</p>
+                <p class="muted">2023 – 2027</p>
+            </section>
+        </div>
+
+        <!-- Skills -->
+        <section id="skills" class="block">
+            <h2>Skills</h2>
+            <ul class="skills">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>React.js</li>
+                <li>Next.js</li>
+                <li>Node.js</li>
+                <li>Express.js</li>
+                <li>MongoDB</li>
+                <li>Git &amp; GitHub</li>
+            </ul>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="block">
+            <h2>Projects</h2>
+            <div class="projects">
+                <article class="project">
+                    <img src="https://amnaah-jameel.vercel.app/projects/vespera.jpg" alt="Vespera Mart screenshot">
+                    <div class="project-body">
+                        <h3>Vespera Mart</h3>
+                        <p>An online shopping platform.</p>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <img src="https://amnaah-jameel.vercel.app/projects/khana-hero.png" alt="Khana screenshot">
+                    <div class="project-body">
+                        <h3>Khana</h3>
+                        <p>A frontend restaurant website.</p>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <img src="https://amnaah-jameel.vercel.app/projects/connectify.png" alt="Connectify screenshot">
+                    <div class="project-body">
+                        <h3>Connectify</h3>
+                        <p>Global marketing and sales solutions platform.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="block">
+            <h2>Contact me</h2>
+            <div class="contact">
+                <div class="contact-info">
+                    <h3>Let's connect</h3>
+                   <p>
+    Have a project in mind or want to discuss a collaboration?
+    I'd love to hear from you! Feel free to reach out through
+    social media or email. I'm always open to new opportunities,
+    creative ideas, and meaningful connections.
+</p>
+                    <p class="email"><i class="fa-solid fa-envelope"></i> <a href="mailto:i.amnajameel@gmail.com">i.amnajameel@gmail.com</a></p>
+                    <div class="socials">
+                        <a href="https://www.linkedin.com/in/amna-jameel" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://www.instagram.com/aamnaah.732/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://github.com/amna-jameel" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+
+                <form class="form" action="">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your name" required>
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" placeholder="What is this about?">
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Write your message" required></textarea>
+
+                    <button class="btn btn-primary" type="submit">Send message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap">© 2026 Amna Jameel</div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,211 @@
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #130D12;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+}
+
+/* Navbar */
+nav {
+    background-color: #291923;
+    margin-top: 10px;
+    border-radius: 25px;
+    margin: 10px auto;
+    width: 800px;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    color: #D9A7B8;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* Profile */
+.card {
+    width: 90%;
+    margin: auto;
+    text-align: center;
+    padding: 30px;
+    color: white;
+}
+.container{
+    display: flex;
+    flex-direction: row;
+    gap: 150px;
+    justify-content: center;
+}
+.container  img {
+    height: 180px;
+    width: 180px;
+    border-radius: 20%;
+    border: 4px solid #A85D78;
+    object-fit: cover;
+}
+
+.container h1 {
+    font-size: 40px;
+    margin-top: 10px;
+    text-align: start;
+}
+
+.container h2 {
+    font-size: 18px;
+    color: #D9A7B8;
+    margin-bottom: 12px;
+}
+.links{
+margin-top: 29px;
+}
+
+.about-edu{
+    display: flex;
+    gap: 15px;
+    margin: 0px 100px;
+    
+}
+.about-edu section{
+    border: 1px solid #A85D78;
+}
+/* Sections */
+section {
+    padding: 25px;
+    margin: 20px auto;
+    background-color: #291923;
+    border-radius: 10px;
+    max-width: 900px;
+}
+
+.card h3 {
+    color: #D9A7B8;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 14px;
+    margin-top: 8px;
+    line-height: 1.5;
+}
+
+/* Social Links */
+.card a {
+    color: #D9A7B8;
+    font-size: 22px;
+    padding: 5px;
+    text-decoration: none;
+}
+
+.card a:hover {
+    color: white;
+}
+
+/* Skills */
+.card ul {
+    list-style: none;
+}
+
+.card ul li {
+    border: 1px solid #A85D78;
+    padding: 7px 12px;
+    margin: 5px;
+    display: inline-block;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+/* Projects */
+.projects {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.project {
+    width: 220px;
+    background-color: #130D12;
+    border: 1px solid #A85D78;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.project img {
+    width: 100%;
+    height: 120px;
+    border-radius: 5px;
+    object-fit: cover;
+}
+
+.project h4 {
+    font-size: 16px;
+    color: #D9A7B8;
+    margin-top: 8px;
+}
+
+.project p {
+    font-size: 12px;
+}
+
+/* Contact Section */
+.contact-section {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    text-align: left;
+    padding: 20px;
+}
+
+.content, .form {
+    width: 50%;
+}
+
+.content h4 {
+    color: #D9A7B8;
+    margin-bottom: 10px;
+}
+
+.content a {
+    display: inline-block;
+    margin-top: 15px;
+}
+
+/* Form */
+.form form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form label {
+    font-size: 14px;
+}
+
+.form input, .form textarea {
+    padding: 10px;
+    background-color: #130D12;
+    border: 1px solid #A85D78;
+    border-radius: 5px;
+    color: white;
+}
+
+.form button {
+    padding: 10px;
+    background-color: #A85D78;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
